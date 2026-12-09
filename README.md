@@ -51,6 +51,6 @@ See [`AGENTS.md`](AGENTS.md), [`PRODUCT.md`](PRODUCT.md), and [`DESIGN.md`](DESI
 ## Author
 
 **ImI** © [Xat](https://github.com/withxat), released under the [MIT](LICENSE) License.<br>
-Authored and maintained by Xat with help from contributors ([list](https://github.com/withxat/ImI/graphs/contributors)).
+Authored and maintained by Xat with help from contributors ([list](https://github.com/withxat/imi/graphs/contributors)).
 
 > [Blog](https://xat.sh) · GitHub [@withxat](https://github.com/withxat) · Telegram [@withxat](https://t.me/withxat) · X [@withxat](https://x.com/withxat) · Email [i@xat.sh](mailto:i@xat.sh)

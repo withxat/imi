@@ -140,15 +140,15 @@ projects:
     summary: A warm, minimal Astro blog template distilled from this site.
   - name: Dash
     date: 2026-07
-    href: https://github.com/withxat/Dash
+    href: https://github.com/withxat/dash
     summary: A SwiftUI Cloudflare client for iPhone. OAuth PKCE sign-in, Workers, Pages, R2, KV, and DNS, with widgets and Live Activities.
   - name: Rehype-Fluent-Emoji
     date: 2026-06
-    href: https://github.com/withxat/Rehype-Fluent-Emoji
+    href: https://github.com/withxat/rehype-fluent-emoji
     summary: A rehype plugin that renders Unicode emoji as Fluent Emoji and preserves the original Unicode characters when copied.
   - name: ImI
     date: 2026-04
-    href: https://github.com/withxat/ImI
+    href: https://github.com/withxat/imi
     summary: This site, built with Astro 7 SSR and deployed on Cloudflare Workers. Trilingual i18n without URL prefixes, CJK fonts subset to the glyphs in use, and edge HTML caching.
 
 skills:

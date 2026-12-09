@@ -137,15 +137,15 @@ projects:
     summary: 从本站提炼出来的 Astro 博客模板，温暖、简洁。
   - name: Dash
     date: 2026-07
-    href: https://github.com/withxat/Dash
+    href: https://github.com/withxat/dash
     summary: SwiftUI 写的 iPhone 端 Cloudflare 客户端：OAuth PKCE 登录，管理 Workers、Pages、R2、KV 和 DNS，带桌面小组件和实时活动。
   - name: Rehype-Fluent-Emoji
     date: 2026-06
-    href: https://github.com/withxat/Rehype-Fluent-Emoji
+    href: https://github.com/withxat/rehype-fluent-emoji
     summary: 把 Unicode emoji 渲染成 Fluent Emoji 的 rehype 插件，复制时保留原始 Unicode 字符。
   - name: ImI
     date: 2026-04
-    href: https://github.com/withxat/ImI
+    href: https://github.com/withxat/imi
     summary: 本站。基于 Astro 7 SSR，部署于 Cloudflare Workers：无 URL 前缀的三语 i18n、按字形子集化的中日文字体、边缘 HTML 缓存。
 
 skills:

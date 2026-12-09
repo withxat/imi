@@ -137,15 +137,15 @@ projects:
     summary: このサイトから切り出した、あたたかくシンプルな Astro ブログテンプレート。
   - name: Dash
     date: 2026-07
-    href: https://github.com/withxat/Dash
+    href: https://github.com/withxat/dash
     summary: SwiftUI で作った iPhone 向けの Cloudflare クライアント。OAuth PKCE でサインインし、Workers、Pages、R2、KV、DNS を管理。ウィジェットとライブアクティビティにも対応。
   - name: Rehype-Fluent-Emoji
     date: 2026-06
-    href: https://github.com/withxat/Rehype-Fluent-Emoji
+    href: https://github.com/withxat/rehype-fluent-emoji
     summary: Unicode の絵文字を Fluent Emoji で表示する rehype プラグイン。コピー時は元の Unicode 文字を保持。
   - name: ImI
     date: 2026-04
-    href: https://github.com/withxat/ImI
+    href: https://github.com/withxat/imi
     summary: このサイト。Astro 7 SSR で構築し、Cloudflare Workers にデプロイ。URL プレフィックスなしの三言語 i18n、使う字形だけにサブセット化した CJK フォント、エッジでの HTML キャッシュ。
 
 skills:

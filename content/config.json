@@ -46,12 +46,12 @@
 					{
 						"title": "Dash",
 						"description": "A SwiftUI Cloudflare client for iPhone, with widgets and Live Activities",
-						"link": "https://github.com/withxat/Dash"
+						"link": "https://github.com/withxat/dash"
 					},
 					{
 						"title": "ImI",
 						"description": "My personal website",
-						"link": "https://github.com/withxat/ImI"
+						"link": "https://github.com/withxat/imi"
 					}
 				]
 			}
